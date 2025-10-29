@@ -1,13 +1,5 @@
 # API спецификация проекта «Распознавание полос движения»
 
-## 🌐 Онлайн-документация
-Полная интерактивная спецификация развёрнута на GitHub Pages:  
-👉 [Открыть Swagger-UI](https://shinyanya.github.io/lab4/swagger/)
-
-## 📦 Скачать спецификацию
-Файл `openapi.yaml`:  
-[https://github.com/shinyanya/lab4/blob/main/docs/swagger/openapi.yaml](https://github.com/shinyanya/lab4/blob/main/docs/swagger/openapi.yaml)
-
 ## 📋 Эндпоинты (кратко)
 | Метод | Путь | Описание |
 |-------|------|----------|
