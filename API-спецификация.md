@@ -26,7 +26,3 @@
 - `hough_min_line_length` (integer) — минимальная длина линии
 - `hough_max_line_gap` (integer) — максимальный разрыв между линиями
 - `roi_points` (array) — координаты области интереса (JSON)
-
-## 🧪 Пример запроса (GET /settings)
-```bash
-curl https://virtserver.swaggerhub.com/shinyanya/lanedetect/1.0.0/settings
